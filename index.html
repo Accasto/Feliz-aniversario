@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Birthday Animation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@700;800&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="wrap">
+      <div id="greeting">🎉 Feliz Aniversário! 🎉</div>
+
+      <canvas id="canvas" width="1100" height="680"></canvas>
+
+      <div id="controls">
+        <button id="startBtn">🎁 Abrir Surpresa</button>
+      </div>
+
+      <div id="bottomControls" class="hidden">
+        <button id="viewCardsBtn">📖 Ver Cartinhas</button>
+        <button id="resetBtn">🔄 Reiniciar</button>
+      </div>
+
+      <div id="cardsView" class="hidden">
+        <div id="stars"></div>
+        <div id="cardsHeader">
+          <button id="backToTreeBtn">← Voltar para a árvore</button>
+          <h2>💌 Cartinhas para você</h2>
+          <p id="cardsHint">Toque em um envelope para abrir</p>
+        </div>
+        <div id="cardsGrid"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
